@@ -1,0 +1,6 @@
+# The private repo ref12labs/azurite publishes its public builds here: its release workflow on main gets a token for this repo for one hour.
+subject_pattern: 'repo:ref12labs(@257239574)?/azurite(@1515952372)?:ref:refs/heads/main'
+claim_pattern:
+  job_workflow_ref: 'ref12labs/azurite/\.github/workflows/release\.yml@refs/heads/main'
+permissions:
+  contents: write
